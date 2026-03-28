@@ -1,0 +1,31 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is It New Year!</title>
+<link rel="stylesheet" href="{% static 'newyear/style.css' %}">    <!---
+    <style>
+        .check{
+           
+            text-align:center;
+            vertical-align: center;
+            margin :auto;
+            margin-top: 300px;
+            font-weight: bold;
+            font-size: 100px;
+
+        }
+    </style>   -->
+</head>
+<body style="display: flex;">
+    {% if newyear %}
+    <h1 class="check">YES</h1>
+ {% else %}
+
+    <h1 class="check">NO</h1>
+    {% endif %}
+</body>
+</html>
